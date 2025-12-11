@@ -1,0 +1,67 @@
+/* Base styles */
+body {
+    font-size: 16px;
+    color: #fff;
+    background-color: #fff; /* White background for the page */
+    font-family: 'Oxygen', sans-serif;
+}
+
+/** HEADER / NAVBAR STYLES **/
+#header-nav {
+    background-color: #f8f8f8;
+    border-radius: 0;
+    border: 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid #e7e7e7;
+}
+
+.navbar-brand {
+    padding-top: 25px;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #555 !important; 
+}
+
+.navbar-header button.navbar-toggle, .navbar-header .icon-bar {
+    border: 1px solid #61122f;
+}
+.navbar-header .icon-bar {
+    background-color: #61122f;
+}
+
+/* Styles for the Mobile Dropdown Menu */
+/* Ensure the dropdown has a background color distinct from content */
+#nav-list {
+    background-color: #EEDD82; /* Light Gold color */
+    border: 1px solid #e7e7e7;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+#nav-list a {
+    color: #000;
+    text-align: center;
+    border-bottom: 1px solid #fff; 
+}
+
+#nav-list a:hover {
+    background-color: #e7e7e7;
+}
+
+/** GENERAL CONTENT STYLES **/
+
+h1 {
+    color: #000;
+    margin-bottom: 30px;
+    /* text-center class in HTML handles the alignment */
+}
+
+/* The requested Tall Section */
+.tall-section {
+    background-color: #999; /* Gray background to distinguish from white body */
+    height: 1000px;         /* Forced height to make the page scrollable */
+    padding: 20px;
+    color: #000;
+    border: 2px solid #333;
+    margin-bottom: 30px;
+}
